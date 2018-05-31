@@ -1,1 +1,1 @@
-&copy;This library is licensened under BSD v3
+&copy;This library is licensened under [BSD v3](License.md)
