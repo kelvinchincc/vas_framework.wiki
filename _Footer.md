@@ -1,0 +1,1 @@
+&copy;This library is licensened under BSD v3
