@@ -12,4 +12,4 @@ Virtual Assistant Framework (VAS Framework) is a simple C++ game framework that 
 Ready, take a look at [here](GettingStart.md) for getting start.
 
 # Library Refrence
-For the documentation of the library, please refer to [here](Libraries/Catalogue)
+For the documentation of the library, please refer to [here](Catalogue)
